@@ -4,3 +4,4 @@ out/
 *.obj
 *.pdb
 *.ilk
+platform_inspector_scores.txt
